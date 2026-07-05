@@ -39,7 +39,6 @@
   let chatInput = $state('');
   let isChatLoading = $state(false);
   
-  // Modal State
   let activeModal = $state<'privacy' | 'terms' | null>(null);
 
   function handleFileChange(event: Event) {
